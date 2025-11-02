@@ -1,0 +1,16 @@
+[
+  {
+    "alert_id": "A101",
+    "trade_type": "Equity",
+    "description": "High volume trade detected in ABC Corp shares",
+    "amount": 1000000,
+    "risk_score": 8.5
+  },
+  {
+    "alert_id": "A102",
+    "trade_type": "Derivatives",
+    "description": "Frequent trading activity in volatile instruments",
+    "amount": 500000,
+    "risk_score": 9.2
+  }
+]
